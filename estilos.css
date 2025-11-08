@@ -1,0 +1,22 @@
+body{background-color: blue;
+font-family: Verdana, Geneva, Tahoma, sans-serif;}
+
+/* estilo para la caja principal de la tarjeta*/
+.tarjeta {width: 400px;
+background-color: white;
+margin: 50px;
+padding: 30px;
+border: 1px;
+border-radius: 10px;}
+tarjeta h2{color: azure;
+text-align: center;
+margin-top: 0;}
+
+.tarjeta .puesto{color: teal;
+text-align: center;
+font-style: italic;
+font-size: 18px;}
+
+.tarjeta .contacto{color: gray;
+text-align: center;
+font-size: 14px;}
